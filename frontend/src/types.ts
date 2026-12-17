@@ -5,6 +5,7 @@ export const EmployeeSchema = z.object({
   age: z.number().int().positive("Age must be a positive number"),
   country: z.string().min(1, "Country is required"),
   img: z.string().url("Img must be a valid URL string"),
+  city: z.string()
 });
 export type Employee = z.infer<typeof EmployeeSchema>
 export const stylingForCards={width:"30%", margin:5, padding:10, backgroundColor:"darkslategrey"}

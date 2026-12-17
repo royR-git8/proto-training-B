@@ -2,7 +2,7 @@ import "./Employees.css";
 import { useState } from "react";
 import { SearchBar } from "./SearchBar";
 import { FilteredTable } from "./EmployeeTable";
-import { useEmployees } from "./useEmployees";
+import { useEmployees } from "./fetchUtils";
 import type { Employee } from "./types";
 
 
