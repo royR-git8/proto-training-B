@@ -1,6 +1,6 @@
 import { MapContainer, TileLayer } from "react-leaflet";
 import Markers from "./markers";
-import type { Employee } from "../types";
+import type { Employee } from "./types";
 
 // Israel map configuration
 const ISRAEL_CENTER: [number, number] = JSON.parse(
