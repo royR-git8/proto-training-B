@@ -1,4 +1,3 @@
-
 import L from "leaflet";
 
 import "leaflet/dist/leaflet.css";
@@ -17,20 +16,19 @@ L.Icon.Default.mergeOptions({
   shadowUrl: markerShadow,
 });
 
-
-
-// Main map component
 function MapPage() {
-  const {employees} = fetchEmployeesForMapPage();
+  const { employees } = fetchEmployeesForMapPage();
   if (Array.isArray(employees))
+    return (
+      <div className="map-wrapper">
+        <IsraelMap markerEmployees={employees} />
+      </div>
+    );
   return (
-    <div className="map-wrapper">
-      <IsraelMap markerEmployees={employees} />
+    <div>
+      error loading map and fetching employees and markers please try again
     </div>
   );
-  return( <div>
-    error loading map and fetching employees and markers please try again
-  </div>)
 }
 
- export default MapPage
+export default MapPage;

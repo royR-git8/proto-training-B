@@ -20,7 +20,7 @@ const SEARCHABLE_FIELDS = [
   "name",
   "age",
   "country",
-  "city"
+  "city",
 ] as const satisfies (keyof Employee)[];
 
 export function searchEmployees(
@@ -44,9 +44,9 @@ app.get("/employees", (req: Request, res: Response) => {
   const empployeedata = searchEmployees(employees, q);
   res.json(empployeedata);
 });
-app.get("/map", (req: Request, res: Response)=>{
-  res.json(employees)
-} );
+app.get("/map", (req: Request, res: Response) => {
+  res.json(employees);
+});
 app.listen(3000, () => {
   console.log("Server running at http://localhost:3000");
 });

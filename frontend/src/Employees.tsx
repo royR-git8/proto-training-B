@@ -5,13 +5,9 @@ import { FilteredTable } from "./EmployeeTable";
 import { useEmployees } from "./fetchUtils";
 import type { Employee } from "./types";
 
-
-
 export type EmployeesProps = {
   employees: Array<Employee>;
 };
-
-
 
 function Employees() {
   const [filterEmployees, setFilterEmployees] = useState("");
