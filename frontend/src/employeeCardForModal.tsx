@@ -1,4 +1,4 @@
-import {  type Employee } from "./types";
+import { type Employee } from "./types";
 import Card from "@mui/material/Card";
 export function deployCard(employee: Employee) {
   if (employee != undefined)
@@ -9,8 +9,8 @@ export function deployCard(employee: Employee) {
           style={{
             width: "100%",
             padding: "24px",
-            backgroundColor: "#243b3b", 
-            color: "#f8fafc", 
+            backgroundColor: "#243b3b",
+            color: "#f8fafc",
             borderRadius: "16px",
             boxShadow: "0 20px 25px -5px rgba(0, 0, 0, 0.5)",
             border: "1px solid rgba(255, 255, 255, 0.1)",

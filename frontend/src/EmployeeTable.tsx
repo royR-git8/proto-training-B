@@ -2,7 +2,12 @@ import Card from "@mui/material/Card";
 import Box from "@mui/material/Box";
 import Modal from "@mui/material/Modal";
 import Typography from "@mui/material/Typography";
-import { modalStyle, stylingForCards, stylingForDiv, type Employee } from "./types";
+import {
+  modalStyle,
+  stylingForCards,
+  stylingForDiv,
+  type Employee,
+} from "./types";
 import { useState } from "react";
 import { deployCard } from "./employeeCardForModal";
 export type FilteredTableProps = {
@@ -19,10 +24,15 @@ export function FilteredTable({ filteredEmployees }: FilteredTableProps) {
   return (
     <div style={stylingForDiv}>
       {filteredEmployees.map((employee, index) => (
-        <Card onClick={() => {
-                  handleOpen();
-                  setEmployee(employee);
-                }} variant="outlined" style={stylingForCards} key={index}>
+        <Card
+          onClick={() => {
+            handleOpen();
+            setEmployee(employee);
+          }}
+          variant="outlined"
+          style={stylingForCards}
+          key={index}
+        >
           <ul>
             <li id={employee.name}>name of employee: {employee.name}</li>
             <li>
@@ -33,7 +43,6 @@ export function FilteredTable({ filteredEmployees }: FilteredTableProps) {
                 alt={employee.name}
               />
             </li>
-           
           </ul>
         </Card>
       ))}
@@ -43,9 +52,7 @@ export function FilteredTable({ filteredEmployees }: FilteredTableProps) {
         aria-labelledby="modal-modal-title"
         aria-describedby="modal-modal-description"
       >
-        <Box
-          sx={modalStyle}
-        >
+        <Box sx={modalStyle}>
           <Typography id="modal-modal-title" variant="h6"></Typography>
           <Typography id="modal-modal-description">
             {deployCard(employee as Employee)}

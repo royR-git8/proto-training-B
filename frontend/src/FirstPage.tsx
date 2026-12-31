@@ -13,10 +13,7 @@ function FirstPage() {
           application and here is a photo of the logo of ofek
         </div>
         <br />
-        <img
-          className="imgStyles"
-          src={getPicUrl}
-        />
+        <img className="imgStyles" src={getPicUrl} />
       </body>
     </>
   );
