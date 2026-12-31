@@ -24,7 +24,7 @@ export function FilteredTable({ filteredEmployees }: FilteredTableProps) {
                   setEmployee(employee);
                 }} variant="outlined" style={stylingForCards} key={index}>
           <ul>
-            <li>name of employee: {employee.name}</li>
+            <li id={employee.name}>name of employee: {employee.name}</li>
             <li>
               photo:
               <img
